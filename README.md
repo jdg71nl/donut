@@ -8,7 +8,7 @@ https://www.a1k0n.net/2006/09/20/obfuscated-c-donut-2.html
 
 https://www.ioccc.org/2006/sloane/index.html
 
-//
+`#`
 https://github.com/ioccc-src/winner
 
 https://github.com/ioccc-src/winner.git
